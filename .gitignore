@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.sf/
+FinTech Lab/
+Python-Learning/
+.env
