@@ -1,8 +1,8 @@
 Age = 20
 Marks = 90.78
 
-print(type(Age))
-print(type(Marks))
+print(type(Age)) #type of variable
+print(type(Marks)) #type of variable
 
-print(id(Age))
-print(id(Marks))
+print(id(Age)) #address of variable
+print(id(Marks)) #address of variable
