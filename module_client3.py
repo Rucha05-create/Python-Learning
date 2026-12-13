@@ -1,0 +1,13 @@
+from Arithmetic import Addition,Subtraction
+def main():
+    Value1 = int(input("Enter first number : "))
+    Value2 = int(input("Enter second number : "))
+
+    Ans = Addition(Value1,Value2) #business logic
+    print("Addition is ",Ans)
+
+    Ans = Subtraction(Value1,Value2) #business logic
+    print("Subtraction is ",Ans)
+
+if __name__ == "__main__":
+    main()
