@@ -1,5 +1,7 @@
-Age = int(input("Enter your Age : "))
+from sys import getsizeof
 
-print("Data type of ",Age,"is ",type(Age))
-print("ID of ",Age,"is ",id(Age))
-print("Size of ",Age,"is ",id(Age))
+value = int(input("Enter a value: "))
+
+print("Data Type:", type(value))
+print("Memory Address:", id(value))
+print("Size in Bytes:", getsizeof(value))
