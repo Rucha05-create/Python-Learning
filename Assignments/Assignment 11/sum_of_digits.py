@@ -12,6 +12,5 @@ def main():
     Ans = Sum(No)
     print("Sum of digits is : ",Ans)
 
-
 if __name__ == "__main__":
     main()
