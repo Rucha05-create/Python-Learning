@@ -5,7 +5,7 @@ def demo():
     
 def main():
     print("Inside Main : ",threading.get_ident())
-    demo()
+    
 
 if __name__  == "__main__":
     main()
