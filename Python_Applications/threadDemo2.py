@@ -1,0 +1,11 @@
+import threading
+
+def demo():
+    print("Inside Demo : ",threading.get_ident())
+    
+def main():
+    print("Inside Main : ",threading.get_ident())
+    
+
+if __name__  == "__main__":
+    main()
