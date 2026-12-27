@@ -15,11 +15,12 @@ def SumOdd(No):
     
 def main():
     start_time = time.perf_counter()
-    SumEven(9000000)
-    SumOdd(90000000)
+    SumEven(12000000)
+    SumOdd(1200000)
     end_time = time.perf_counter()
 
-    print(f"Time required : {end_time-start_time:.4f}")
+    print(f"Time required : {end_time-start_time:.4f}") # f after print means we want formatted text
+    # .4f means just diplay first for decimal numbers 
 
 if __name__  == "__main__":
     main()
