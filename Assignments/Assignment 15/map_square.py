@@ -1,11 +1,10 @@
-def Square():
-
-    
+Square = lambda No: (No ** 2)
 
 def main():
-    Data = list(int(input("Enter the numbers : ")))
+    Data = [1,2,3,4,5,6,7,8,9,10]
+    print("Input Data is : ",Data)
 
-    MData = (map(Square,Data))
+    MData = list((map(Square,Data)))
     print("Numbers after squaring : ",MData)
 
 if __name__ == "__main__":
