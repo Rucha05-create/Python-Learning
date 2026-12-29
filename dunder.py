@@ -1,1 +1,0 @@
-print(__name__) #this file is not dependent on any other file,it runs on its own
